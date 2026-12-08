@@ -10,7 +10,7 @@ Two things about this checkpoint shape the module and are stated rather than hid
   Python files it will import, which are manifest entries for exactly that reason.
 * **Its pinned code needs a recent Transformers.** The upstream revision pinned here calls
   `transformers.masking_utils.create_bidirectional_mask(inputs_embeds=...)`, which exists only in
-  Transformers 5.5.0 and later, so this package pins `transformers==5.17.0` rather than the fleet's
+  Transformers 5.5.0 and later, so this package pins `transformers==5.20.2` rather than the fleet's
   4.57.6. See `docs/WEIGHTS.md`.
 * **Its attention is stochastic unless told otherwise.** MoLFormer uses linear attention with
   random feature maps. The upstream config ships `deterministic_eval: false`, which redraws those
