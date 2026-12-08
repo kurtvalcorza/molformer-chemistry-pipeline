@@ -79,7 +79,7 @@ def test_mol_m1_lock_covers_every_runtime_distribution() -> None:
     locked = build.lock_packages(LOCK.read_text(encoding="utf-8"))
     missing = [d for d in RUNTIME_DISTRIBUTIONS if build._canonical(d) not in locked]
     assert not missing, f"lock misses runtime distributions {missing}"
-    assert locked["transformers"] == "5.17.0"
+    assert locked["transformers"] == "5.20.2"
 
 
 def test_mol_m1_lock_covers_every_src_import() -> None:
