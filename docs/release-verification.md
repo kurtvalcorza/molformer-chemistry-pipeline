@@ -83,7 +83,7 @@ Before changing the registry status from `Candidate` to `Release-grade`:
    `LEARNING_RATE = 1e-4`, `BATCH_SIZE = 8`, `TRAINABLE_LAYERS = 2`);
 4. verify that Section 1 reports `NOTEBOOK_SOURCE.repository_revision` equal to the revision recorded in
    `metadata.dimer.generated_from` and that the installed core package versions equal the inline `PINS`
-   (= `pyproject.toml`): `torch==2.14.0`, `torchvision==0.29.0`, `torchaudio==2.11.0`, **`transformers==5.17.0`**,
+   (= `pyproject.toml`): `torch==2.14.0`, `torchvision==0.29.0`, `torchaudio==2.11.0`, **`transformers==5.20.2`**,
    `huggingface-hub==1.32.0`, `tokenizers==0.23.2`, `safetensors==0.8.0`, `numpy==2.5.3`, installed by Section 1 into
    an isolated environment built from the hash-locked `tutorials/requirements-colab.lock.txt`. Nothing is installed
    into the kernel and no restart is expected; a run that needed a restart is not a one-pass Run all and does not
